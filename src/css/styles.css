@@ -250,6 +250,7 @@ p,h1 {
     left: 50%;
 
     transform: translate(-50%, -50%);
+    filter: brightness(0) saturate(100%) invert(32%) sepia(86%) saturate(1821%) hue-rotate(323deg) brightness(97%) contrast(97%);
 }
 
 /* ENVELOPE FLAP */
